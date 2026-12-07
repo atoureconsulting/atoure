@@ -25,11 +25,11 @@ Full guide and diagram: `tools/social-media/README.md`.
 | Story sequences | `ig-story` |
 | Engaging: replies to comments, DMs, outreach to organisers, sponsors and creators, comments on their posts | `ig-reply`, `ig-dm`, `ig-comment`. Drafts only: the user sends them (BrightBean inbox or the app) |
 | Reviewing which posts worked | `ig-audit` with Windsor.ai or BrightBean numbers, then an `atoure-social` post-mortem |
-| Finished post images, carousels, covers, thumbnails | `design-engine` skill. Brand settings are in `brand.config.json` at the repo root: use them and do not run its onboarding. For photos, use Higgsfield, not the nano-banana server its docs mention |
+| Finished post images, carousels, covers, thumbnails | `design-engine` skill. Brand settings are in `brand.config.json` at the repo root: use them and do not run its onboarding. For generated images, use the free generators (row below), not the nano-banana server its docs mention |
 | Websites, landing pages, design reviews and checks | Impeccable (`tools/impeccable/`) |
 | Films made in code | Lemo-Opuscar (`tools/lemo-opuscar/`) |
-| Realistic or creator-style video, photos, thumbnails, trending audio, virality check | Higgsfield connector |
-| Free mood and concept images (deck covers, backgrounds, concept slides) | Ideogram, Leonardo or Craiyon, in the user's browser: Claude writes the prompt in each tool's format and the user generates. Never a real person's likeness; free plans can be public, so no client names or confidential details in prompts. Guide: `tools/social-media/README.md`, "Making images and videos" |
+| Realistic or creator-style video, trending audio, virality check | Higgsfield connector, only when the user asks for Higgsfield by name: it is paid |
+| Any image the user asks Claude to generate ("generate this"), mood and concept images, deck covers, backgrounds | The free generators: Ideogram or Leonardo (the user's free accounts) or Craiyon. Never Higgsfield or another paid tool unless the user names it. Where Claude has a browser on the user's computer (the Claude desktop app with Claude in Chrome or the app's own browser, signed in), Claude enters the prompt, generates and saves the images itself. A cloud session cannot: it has no browser, the sites block servers (Craiyon answers with a Cloudflare check) and the Ideogram and Leonardo APIs are paid, so there Claude says so and gives the prompt in each tool's format. Never a real person's likeness; free plans can be public, so no client names or confidential details in prompts. Guide: `tools/social-media/README.md`, "Making images and videos" |
 | Templates and quick edits | Canva connector |
 | Instagram insights (read only) | Windsor.ai connector, account `atoure.management` |
 | Drafts, client approval, scheduling, inbox, analytics (Instagram, LinkedIn and more) | `brightbean-studio` skill with the BrightBean connector. The only publisher |

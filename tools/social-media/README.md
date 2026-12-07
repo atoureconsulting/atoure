@@ -79,7 +79,10 @@ BrightBean is the only publisher, so nothing goes out twice.
 Start from what the image has to show.
 
 1. **A real person, client, event or place that must be true:** use real
-   photos and footage. Never generate a likeness of a real person.
+   photos and footage. Generate a likeness of a real person only when that
+   person has agreed (you confirm it to Claude). Claude then uses their
+   photos as references, marks the image "Illustration" and keeps it to the
+   work they agreed to.
 2. **A mood, concept or background image** (deck covers, concept slides,
    thumbnails with no real people): Claude writes the prompt for the tool you
    pick, in that tool's format, sized to the frame the image will fill.

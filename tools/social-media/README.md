@@ -28,16 +28,14 @@ Watch (reviews videos and reels, `tools/watch/`).
 **Connected to your Claude account:**
 - Higgsfield (paid): video, trending audio, virality check. Used only when
   you ask for it by name; never for images by default.
-- Canva: designs, templates, video, and image generation (free within your
-  Canva plan's AI allowance; works from any Claude session).
+- Canva: designs, templates and video.
 - Windsor.ai: linked to @atoure.management for Instagram insights (read only).
 - Google Drive and Gmail.
 
-**Free image generators:** Canva, Ideogram, Leonardo and Craiyon. They make
-every image Claude generates. Canva works from any session. The other three
-run in a browser: Claude uses them itself where it has a browser on your
-computer, and gives you the prompts in a cloud session (see "Making images
-and videos").
+**Free image generators:** Ideogram, Leonardo and Craiyon. They make every
+image Claude generates. They run in a browser: Claude uses them itself where
+it has a browser on your computer, and gives you the prompts in a cloud
+session (see "Making images and videos").
 - The marketing skills (campaign plans, content, performance reports, SEO audit) and the brand-voice skills.
 
 `CLAUDE.md` at the top of the repository tells Claude which tool to use for
@@ -54,7 +52,7 @@ which job.
    - Reel scripts: `ig-reel`, with scored hooks and a timed beat sheet.
    - Images and carousels: Design Engine or Canva.
    - Films: Lemo-Opuscar.
-   - Generated images, free: Canva, Ideogram, Leonardo or Craiyon.
+   - Generated images, free: Ideogram, Leonardo or Craiyon.
    - Realistic video: Higgsfield, only when you ask for it (paid).
    - Website articles: `atoure-social` repurposing.
 4. **Check.**
@@ -86,7 +84,6 @@ Start from what the image has to show.
 
    | Tool | Use it for | Cost | How |
    |---|---|---|---|
-   | Canva (connected) | Photoreal mood and concept images, made by Claude from any session | Free within your Canva plan's AI allowance | Claude generates directly and shows you the variations. When the allowance runs out, Canva pauses between images until it resets |
    | Craiyon (craiyon.com) | Quick sketches to test an idea before spending credits | Free | In your browser. Claude gives a short version of the prompt, which suits it best |
    | Ideogram (ideogram.ai) | Posters and images with lettering; follows prompts closely | Free plan with limits | In your browser. Turn Magic Prompt off so the prompt stays as written |
    | Leonardo (leonardo.ai) | Photorealistic mood images, image to image, short clips from a still | Free plan with limits | In your browser. Pick a photoreal model and paste the negative prompt in its own field |
@@ -94,9 +91,7 @@ Start from what the image has to show.
 
    When you say "generate this" (with a prompt, or one from Claude's prompt
    page), Claude uses the free generators, never a paid one unless you name
-   it, and shows you a few variations to choose from before anything goes in
-   a deck or post. From any session, Claude generates with Canva. In the
-   Claude desktop app, with Claude in Chrome or the app's own
+   it. In the Claude desktop app, with Claude in Chrome or the app's own
    browser and you signed in to Ideogram and Leonardo, Claude opens the tool,
    enters the prompt, generates and saves the images. Sign in once yourself;
    never send Claude a password.
@@ -110,12 +105,10 @@ Start from what the image has to show.
 
 Rules for the free tools:
 - A cloud session (Claude on the web or phone, working in a container)
-  cannot use Ideogram, Leonardo or Craiyon: it has no browser, the sites
-  block servers (Craiyon answers with a Cloudflare check) and the Ideogram
-  and Leonardo APIs are paid. There Claude generates with Canva and gives
-  you the prompt in each of the other tools' formats.
-- Canva's generator returns a small preview to Claude; the full size image
-  is in your Canva. To use one in a deck, Claude exports it from Canva.
+  cannot use them: it has no browser, the sites block servers (Craiyon
+  answers with a Cloudflare check) and the Ideogram and Leonardo APIs are
+  paid. There Claude gives you the prompt in each tool's format. For
+  generation done for you, ask in the Claude desktop app.
 - On free plans, images are often public in the tool's gallery. Keep client
   names, unreleased plans and confidential details out of prompts.
 - Check each tool's terms before using an image in client work or ads, and

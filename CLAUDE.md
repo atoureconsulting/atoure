@@ -29,6 +29,7 @@ Full guide and diagram: `tools/social-media/README.md`.
 | Websites, landing pages, design reviews and checks | Impeccable (`tools/impeccable/`) |
 | Films made in code | Lemo-Opuscar (`tools/lemo-opuscar/`) |
 | Realistic or creator-style video, photos, thumbnails, trending audio, virality check | Higgsfield connector |
+| Free mood and concept images (deck covers, backgrounds, concept slides) | Ideogram, Leonardo or Craiyon, in the user's browser: Claude writes the prompt in each tool's format and the user generates. Never a real person's likeness; free plans can be public, so no client names or confidential details in prompts. Guide: `tools/social-media/README.md`, "Making images and videos" |
 | Templates and quick edits | Canva connector |
 | Instagram insights (read only) | Windsor.ai connector, account `atoure.management` |
 | Drafts, client approval, scheduling, inbox, analytics (Instagram, LinkedIn and more) | `brightbean-studio` skill with the BrightBean connector. The only publisher |

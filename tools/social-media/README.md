@@ -30,6 +30,10 @@ Watch (reviews videos and reels, `tools/watch/`).
 - Canva: designs, templates and video.
 - Windsor.ai: linked to @atoure.management for Instagram insights (read only).
 - Google Drive and Gmail.
+
+**Free tools you use in your browser:** Ideogram, Leonardo and Craiyon for
+mood and concept images. Claude writes the prompts; you generate the images
+and send back the ones you keep (see "Making images and videos").
 - The marketing skills (campaign plans, content, performance reports, SEO audit) and the brand-voice skills.
 
 `CLAUDE.md` at the top of the repository tells Claude which tool to use for
@@ -46,7 +50,9 @@ which job.
    - Reel scripts: `ig-reel`, with scored hooks and a timed beat sheet.
    - Images and carousels: Design Engine or Canva.
    - Films: Lemo-Opuscar.
-   - Realistic video and photos: Higgsfield.
+   - Mood and concept images, free: Ideogram, Leonardo or Craiyon, from
+     prompts Claude writes.
+   - Realistic video and final photos: Higgsfield.
    - Website articles: `atoure-social` repurposing.
 4. **Check.**
    - Wording: `ig-human` (removes AI tells), `ig-caption` for captions,
@@ -65,11 +71,45 @@ which job.
 
 BrightBean is the only publisher, so nothing goes out twice.
 
+## Making images and videos
+
+Start from what the image has to show.
+
+1. **A real person, client, event or place that must be true:** use real
+   photos and footage. Never generate a likeness of a real person.
+2. **A mood, concept or background image** (deck covers, concept slides,
+   thumbnails with no real people): Claude writes the prompt for the tool you
+   pick, in that tool's format, sized to the frame the image will fill.
+
+   | Tool | Use it for | Cost | How |
+   |---|---|---|---|
+   | Craiyon (craiyon.com) | Quick sketches to test an idea before spending credits | Free | In your browser. Claude gives a short version of the prompt, which suits it best |
+   | Ideogram (ideogram.ai) | Posters and images with lettering; follows prompts closely | Free plan with limits | In your browser. Turn Magic Prompt off so the prompt stays as written |
+   | Leonardo (leonardo.ai) | Photorealistic mood images, image to image, short clips from a still | Free plan with limits | In your browser. Pick a photoreal model and paste the negative prompt in its own field |
+   | Higgsfield | Final photos and video, creator style, trending audio, virality check | Paid credits | Connected to Claude, so Claude can generate directly once you agree the spend |
+
+3. **Video:** Higgsfield for realistic and creator style video, Lemo-Opuscar
+   for films made in code, Canva for quick edits, Leonardo for short free
+   clips from a still. Watch reviews the finished cut.
+4. **Back into the work:** send Claude the images you keep. Claude places them
+   in decks (`atoure-deck`) or posts (Design Engine) at their own proportions,
+   without cropping.
+
+Rules for the free tools:
+- Claude cannot open Ideogram, Leonardo or Craiyon from a cloud session: they
+  need your browser and your login, and their APIs are paid. With the Claude
+  in Chrome extension, Claude can use them in your own browser.
+- On free plans, images are often public in the tool's gallery. Keep client
+  names, unreleased plans and confidential details out of prompts.
+- Check each tool's terms before using an image in client work or ads, and
+  mark generated images as illustrations where a reader could take them for
+  real. In client decks they go on concept slides only.
+
 ## By channel
 
 | Channel | Plan and write | Make | Publish and measure |
 |---|---|---|---|
-| Instagram | `atoure-social` (ideas, carousels, calendar), `ig-reel`, `ig-story`, checked with `ig-human` and `ig-caption` | Design Engine, Canva, Higgsfield, Lemo-Opuscar | BrightBean (scheduling, inbox, analytics); Windsor.ai (insights); `ig-reply`, `ig-dm` for engaging |
+| Instagram | `atoure-social` (ideas, carousels, calendar), `ig-reel`, `ig-story`, checked with `ig-human` and `ig-caption` | Design Engine, Canva, Higgsfield, Lemo-Opuscar; Ideogram, Leonardo, Craiyon for free mood images | BrightBean (scheduling, inbox, analytics); Windsor.ai (insights); `ig-reply`, `ig-dm` for engaging |
 | LinkedIn (company page and founder) | `atoure-social` (posts, document carousels, video) | Design Engine for carousels and covers, Lemo-Opuscar for explainers | BrightBean (company page and personal profile) |
 | Website | `atoure-social` repurposing (articles, case studies), marketing SEO audit | Impeccable for pages, Design Engine for hero images | Not published by these tools; see below |
 

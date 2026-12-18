@@ -1,0 +1,56 @@
+# Tiakola à Yop: website case study
+
+Tiakola's morning in Yopougon with the Député-Maire, Adama Bictogo, on
+Tuesday 15 December 2026, five days before his concert at the Parc des
+Expositions in Abidjan. Everything the website needs for this case study is
+in this folder.
+
+| File | What it is |
+|---|---|
+| `case-study.md` | The page text, in English then French, ready to paste |
+| `data.json` | The same facts as structured data: the three stops, the media coverage and links, the film, the Instagram caption, and each image with its alt text in both languages |
+| `images/` | Eight web-sized images (2000 px on the long side, camera and location data removed) |
+
+## Images
+
+| File | Shows |
+|---|---|
+| `01-arrivee-mairie.jpg` | Tiakola arriving at the Mairie de Yopougon |
+| `02-carte-de-yopougon.jpg` | The mayor showing Tiakola the framed map of the commune |
+| `03-remise-de-la-carte.jpg` | Tiakola and the mayor holding the map (suggested hero image) |
+| `04-plans-place-de-l-independance.jpg` | The mayor presenting the plans for the Place de l'Indépendance |
+| `05-meme-equipe.jpg` | The mayor (number 10) and Tiakola on the same team |
+| `06-accueil-mairie.jpg` | Tiakola with the welcome party at the mairie |
+| `07-delegation.jpg` | The mayor and Tiakola walking with the delegation |
+| `08-film-carton-final.jpg` | The film's title card, to use as the video's poster |
+
+The full-size photos are in the Google Drive folder for Tiakola à Yop, in
+`photos`.
+
+## Before it goes on the website
+
+- **Agreement:** confirm that the Mairie de Yopougon and Tiakola's team are
+  happy for AToure to show this as a case study (the repository rule on client
+  names).
+- **Media links:** only the first link in `data.json` is confirmed as the
+  Brut Afrique interview. Match the other five to their outlets.
+- **Photo credit:** add the photographer's name.
+- **The film:** not in this repository. The rendered file is about 120 MB,
+  over GitHub's 100 MB limit, and the edit is not final yet (the gold A's
+  place at the start is still open). Once it is final, add the Instagram link
+  to `data.json`, or a compressed web copy here. On a computer screen, the
+  middle of the reel plays sideways, because it is made for a phone turned to
+  landscape. A website copy should be a landscape cut of the same edit.
+- **Results:** add views, reach, shares and follows from Instagram insights
+  (Windsor.ai, account `atoure.management`) once the reel has run for a week.
+- **Instagram handles:** the caption still has `@[mairie]`, `@[maire]` and
+  `@[tiakola]` to fill in.
+
+## Not in this folder, on purpose
+
+This repository is public, so the confidential material for this event is
+kept out of it: the budget, the contract, the proposal and the planning
+documents. The proposal deck, the one-pager and the film prompt are in the
+`atoureconsulting/Tiakola-a-Yop` repository. The budget and the contract are
+files you hold. The case study describes the day as it happened, not as it
+was planned.

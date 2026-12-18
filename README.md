@@ -43,6 +43,9 @@ the plugins it offers. Both scripts are safe to run again.
 - `content/sit-down-series/`: a talking-to-camera video series on African
   market access, cutting between you and matching footage. Series plan,
   filming guide and the full script for episode 1.
+- `content/website/`: text, data and images for atoureconsulting.com, so the
+  site can be updated from this repository. First case study: Tiakola à Yop
+  (Tiakola's morning in Yopougon with the mayor, 15 December 2026).
 
 ## Tools
 

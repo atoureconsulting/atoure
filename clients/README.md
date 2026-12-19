@@ -8,6 +8,7 @@ first two were built with the Creator Visibility Offer
 |---|---|---|
 | `pfl-africa/` | PFL Africa, Rwanda Season Finals trial (October 2026) | Deck PDF, deck source, sample report PDF and web page |
 | `african-mma-league/` | African MMA League (October 2026) | Deck PDF, deck source, sample report PDF and web page |
+| `tiakola-a-yop/` | Tiakola à Yop activation, Yopougon (15 December 2026) | `analytics/`: Instagram views, likes, comments, shares and reposts for every post found on the day |
 
 ## In each folder
 

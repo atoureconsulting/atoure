@@ -50,7 +50,7 @@ covered the visit. Links are in `data.json`.
 ### The film
 
 AToure's film of the day, made for Instagram. It opens on Brut Afrique's
-interview and the media coverage, then turns to landscape for the day
+interview and the media coverage, then widens to landscape for the day
 itself, with a photo for each moment.
 
 ### Results
@@ -99,7 +99,7 @@ couvert la visite. Les liens sont dans `data.json`.
 ### Le film
 
 Le film de la journée réalisé par AToure pour Instagram. Il s'ouvre sur
-l'interview de Brut Afrique et les reprises des médias, puis passe en paysage
+l'interview de Brut Afrique et les reprises des médias, puis s'élargit en paysage
 pour la journée, avec une photo pour chaque moment.
 
 ### Résultats

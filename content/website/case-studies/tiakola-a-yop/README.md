@@ -10,6 +10,7 @@ in this folder.
 | `case-study.md` | The page text, in English then French, ready to paste |
 | `data.json` | The same facts as structured data: the three stops, the media coverage and links, the film, the Instagram caption, and each image with its alt text in both languages |
 | `images/` | Eight web-sized images (2000 px on the long side, camera and location data removed) |
+| `video/tiakola-a-yop-16x9.mp4` | The film for the website: 16:9, 1920 x 1080, 59.5 seconds, about 34 MB. Use `images/08-film-carton-final.jpg` as its poster |
 
 ## Images
 
@@ -35,12 +36,10 @@ The full-size photos are in the Google Drive folder for Tiakola à Yop, in
 - **Media links:** only the first link in `data.json` is confirmed as the
   Brut Afrique interview. Match the other five to their outlets.
 - **Photo credit:** add the photographer's name.
-- **The film:** not in this repository. The rendered file is about 120 MB,
-  over GitHub's 100 MB limit, and the edit is not final yet (the gold A's
-  place at the start is still open). Once it is final, add the Instagram link
-  to `data.json`, or a compressed web copy here. On a computer screen, the
-  middle of the reel plays sideways, because it is made for a phone turned to
-  landscape. A website copy should be a landscape cut of the same edit.
+- **The film:** the website version is in `video/`. Its opening plays as a
+  portrait panel that widens into the landscape footage, so nothing turns
+  sideways on a computer. The Instagram version (about 120 MB) is not in this
+  repository. Add the reel's Instagram link to `data.json` once it is posted.
 - **Results:** add views, reach, shares and follows from Instagram insights
   (Windsor.ai, account `atoure.management`) once the reel has run for a week.
 - **Instagram handles:** the caption still has `@[mairie]`, `@[maire]` and

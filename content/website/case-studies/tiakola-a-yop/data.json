@@ -9,13 +9,39 @@
   "date": "2026-12-15",
   "location": "Yopougon, Abidjan, Côte d'Ivoire",
   "people": [
-    { "name": "Tiakola", "role": { "en": "Artist", "fr": "Artiste" } },
-    { "name": "Adama Bictogo", "role": { "en": "Député-Maire of Yopougon, host of the day", "fr": "Député-Maire de Yopougon, hôte de la journée" } }
+    {
+      "name": "Tiakola",
+      "role": {
+        "en": "Artist",
+        "fr": "Artiste"
+      }
+    },
+    {
+      "name": "Adama Bictogo",
+      "role": {
+        "en": "Député-Maire of Yopougon, host of the day",
+        "fr": "Député-Maire de Yopougon, hôte de la journée"
+      }
+    }
   ],
-  "partner": { "name": "Mairie de Yopougon", "relation": { "en": "In collaboration with", "fr": "En collaboration avec" } },
+  "partner": {
+    "name": "Mairie de Yopougon",
+    "relation": {
+      "en": "In collaboration with",
+      "fr": "En collaboration avec"
+    }
+  },
   "services": {
-    "en": ["Concept", "Strategy", "Execution"],
-    "fr": ["Concept", "Stratégie", "Exécution"]
+    "en": [
+      "Concept",
+      "Strategy",
+      "Execution"
+    ],
+    "fr": [
+      "Concept",
+      "Stratégie",
+      "Exécution"
+    ]
   },
   "credit_line": {
     "en": "Concept, strategy, execution: AToure Management & Consulting. In collaboration with the Mairie de Yopougon.",
@@ -33,7 +59,12 @@
         "en": "The mayor welcomed Tiakola at the town hall and presented him with a framed map of the commune.",
         "fr": "Le maire accueille Tiakola à la mairie et lui remet une carte encadrée de la commune."
       },
-      "images": ["01-arrivee-mairie.jpg", "02-carte-de-yopougon.jpg", "03-remise-de-la-carte.jpg", "06-accueil-mairie.jpg"]
+      "images": [
+        "01-arrivee-mairie.jpg",
+        "02-carte-de-yopougon.jpg",
+        "03-remise-de-la-carte.jpg",
+        "06-accueil-mairie.jpg"
+      ]
     },
     {
       "order": 2,
@@ -42,7 +73,10 @@
         "en": "The mayor showed Tiakola the plans for the future of the square.",
         "fr": "Le maire présente à Tiakola les plans du futur aménagement de la place."
       },
-      "images": ["04-plans-place-de-l-independance.jpg", "07-delegation.jpg"]
+      "images": [
+        "04-plans-place-de-l-independance.jpg",
+        "07-delegation.jpg"
+      ]
     },
     {
       "order": 3,
@@ -51,7 +85,9 @@
         "en": "A community match: the mayor, Tiakola and young people from the neighbourhood on the same team.",
         "fr": "Un match de quartier : le maire, Tiakola et les jeunes de Yopougon dans la même équipe."
       },
-      "images": ["05-meme-equipe.jpg"]
+      "images": [
+        "05-meme-equipe.jpg"
+      ]
     }
   ],
   "key_moment": {
@@ -60,46 +96,157 @@
   },
   "media_coverage": {
     "outlets": [
-      { "outlet": "Brut Afrique", "subject": { "en": "Tiakola's food question", "fr": "La question attiéké ou bœuf bourguignon" } },
-      { "outlet": "Scoop Event CIV", "subject": { "en": "The visit of Yopougon with the mayor", "fr": "La visite de Yopougon avec le maire" } },
-      { "outlet": "Scoop Afrique", "subject": { "en": "Tiakola touring Yopougon", "fr": "Tiakola en visite à Yopougon" } },
-      { "outlet": "Brut Afrique", "subject": { "en": "The maracana match with the mayor", "fr": "Le match de maracana avec le maire" } },
-      { "outlet": "Rap Wave CI", "subject": { "en": "The match at the sports complex", "fr": "Le match au complexe sportif" } },
-      { "outlet": "Brut Afrique", "subject": { "en": "Tiakola in Abidjan for the concert", "fr": "Tiakola à Abidjan pour le concert" } }
+      {
+        "outlet": "Brut Afrique",
+        "subject": {
+          "en": "Tiakola's food question",
+          "fr": "La question attiéké ou bœuf bourguignon"
+        }
+      },
+      {
+        "outlet": "Scoop Event CIV",
+        "subject": {
+          "en": "The visit of Yopougon with the mayor",
+          "fr": "La visite de Yopougon avec le maire"
+        }
+      },
+      {
+        "outlet": "Scoop Afrique",
+        "subject": {
+          "en": "Tiakola touring Yopougon",
+          "fr": "Tiakola en visite à Yopougon"
+        }
+      },
+      {
+        "outlet": "Brut Afrique",
+        "subject": {
+          "en": "The maracana match with the mayor",
+          "fr": "Le match de maracana avec le maire"
+        }
+      },
+      {
+        "outlet": "Rap Wave CI",
+        "subject": {
+          "en": "The match at the sports complex",
+          "fr": "Le match au complexe sportif"
+        }
+      },
+      {
+        "outlet": "Brut Afrique",
+        "subject": {
+          "en": "Tiakola in Abidjan for the concert",
+          "fr": "Tiakola à Abidjan pour le concert"
+        }
+      }
     ],
     "links": [
-      { "url": "https://www.instagram.com/reel/Dg-f3H_oj-N/", "outlet": "Brut Afrique (the food question)" },
-      { "url": "https://www.instagram.com/reel/Dg98BLmgJ7Y/", "outlet": "to confirm" },
-      { "url": "https://www.instagram.com/reel/Dg9-ZjdhIC5/", "outlet": "to confirm" },
-      { "url": "https://www.instagram.com/reel/Dg-b9F6IoOu/", "outlet": "to confirm" },
-      { "url": "https://www.instagram.com/reel/Dg-CYdFgPKE/", "outlet": "to confirm" },
-      { "url": "https://www.instagram.com/reel/Dg-PBcUDbjg/", "outlet": "to confirm" }
+      {
+        "url": "https://www.instagram.com/reel/Dg-f3H_oj-N/",
+        "outlet": "Brut Afrique (the food question)"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dg98BLmgJ7Y/",
+        "outlet": "to confirm"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dg9-ZjdhIC5/",
+        "outlet": "to confirm"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dg-b9F6IoOu/",
+        "outlet": "to confirm"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dg-CYdFgPKE/",
+        "outlet": "to confirm"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dg-PBcUDbjg/",
+        "outlet": "to confirm"
+      }
     ]
   },
   "film": {
     "title": "Tiakola à Yop",
     "format": "Instagram reel, 1080 x 1920, about 60 seconds",
     "description": {
-      "en": "Opens on Brut Afrique's interview and the media coverage, then turns to landscape for the day itself, with a photo for each moment. Ends on the Tiakola à Yop title card.",
+      "en": "Opens on Brut Afrique's interview and the media coverage, then widens to landscape for the day itself, with a photo for each moment. Ends on the Tiakola à Yop title card.",
       "fr": "S'ouvre sur l'interview de Brut Afrique et les reprises des médias, puis passe en paysage pour la journée, avec une photo pour chaque moment. Se termine sur le carton Tiakola à Yop."
     },
-    "file": "not in this repository (too large for GitHub, and the edit is not final yet); see README.md",
+    "file": "The Instagram version is not in this repository (about 120 MB, over GitHub's limit). The website version is in video/.",
     "instagram_url": "add once posted",
-    "poster": "08-film-carton-final.jpg"
+    "poster": "08-film-carton-final.jpg",
+    "website_video": {
+      "file": "video/tiakola-a-yop-16x9.mp4",
+      "format": "16:9, 1920 x 1080, 59.5 seconds, H.264 and AAC, about 34 MB, ready to stream (fast start)",
+      "description": {
+        "en": "The same edit for a screen: the opening plays as a portrait panel in the middle of the frame, then widens into the landscape footage. Nothing turns sideways.",
+        "fr": "Le même montage pour un écran : l'ouverture est un panneau vertical au centre de l'image, qui s'élargit vers les images en paysage. Rien ne tourne."
+      },
+      "poster": "images/08-film-carton-final.jpg"
+    }
   },
   "instagram_caption": "Attiéké poisson ou bœuf bourguignon ? Tiakola a choisi son camp. 🇨🇮\n\nTiakola à Yop 2026.\n\nEn collaboration avec la Mairie de Yopougon @[mairie]\nAvec @[maire] et @[tiakola]\nConcept, stratégie, exécution : AToure Management & Consulting 🖤\n\n#TiakolaAYop #Yopougon #Abidjan",
   "results": {
     "note": "Add the reel's views, reach, shares and follows from Instagram insights (Windsor.ai, account atoure.management) once the reel has run for a week. No figures yet."
   },
   "images": [
-    { "file": "01-arrivee-mairie.jpg", "alt": { "en": "Tiakola stepping out of the car on arrival at the Mairie de Yopougon", "fr": "Tiakola descend de voiture à son arrivée à la Mairie de Yopougon" } },
-    { "file": "02-carte-de-yopougon.jpg", "alt": { "en": "Adama Bictogo, seated, showing Tiakola a framed map of Yopougon in his office", "fr": "Adama Bictogo, assis, montre à Tiakola une carte encadrée de Yopougon dans son bureau" } },
-    { "file": "03-remise-de-la-carte.jpg", "alt": { "en": "Tiakola and Adama Bictogo holding the framed map of Yopougon at the town hall", "fr": "Tiakola et Adama Bictogo tiennent la carte encadrée de Yopougon à la mairie" } },
-    { "file": "04-plans-place-de-l-independance.jpg", "alt": { "en": "Adama Bictogo presenting the plans for the Place de l'Indépendance to Tiakola", "fr": "Adama Bictogo présente à Tiakola les plans de la Place de l'Indépendance" } },
-    { "file": "05-meme-equipe.jpg", "alt": { "en": "Adama Bictogo, in the number 10 shirt, and Tiakola on the same team at the Espace Jesse Jackson", "fr": "Adama Bictogo, maillot numéro 10, et Tiakola dans la même équipe à l'Espace Jesse Jackson" } },
-    { "file": "06-accueil-mairie.jpg", "alt": { "en": "Tiakola smiling among the welcome party at the Mairie de Yopougon", "fr": "Tiakola souriant au milieu de l'accueil à la Mairie de Yopougon" } },
-    { "file": "07-delegation.jpg", "alt": { "en": "Adama Bictogo and Tiakola walking with the delegation in Yopougon", "fr": "Adama Bictogo et Tiakola marchent avec la délégation dans Yopougon" } },
-    { "file": "08-film-carton-final.jpg", "alt": { "en": "Title card of the film: Tiakola à Yop, 15.12.2026, with the AToure logo", "fr": "Carton final du film : Tiakola à Yop, 15.12.2026, avec le logo AToure" } }
+    {
+      "file": "01-arrivee-mairie.jpg",
+      "alt": {
+        "en": "Tiakola stepping out of the car on arrival at the Mairie de Yopougon",
+        "fr": "Tiakola descend de voiture à son arrivée à la Mairie de Yopougon"
+      }
+    },
+    {
+      "file": "02-carte-de-yopougon.jpg",
+      "alt": {
+        "en": "Adama Bictogo, seated, showing Tiakola a framed map of Yopougon in his office",
+        "fr": "Adama Bictogo, assis, montre à Tiakola une carte encadrée de Yopougon dans son bureau"
+      }
+    },
+    {
+      "file": "03-remise-de-la-carte.jpg",
+      "alt": {
+        "en": "Tiakola and Adama Bictogo holding the framed map of Yopougon at the town hall",
+        "fr": "Tiakola et Adama Bictogo tiennent la carte encadrée de Yopougon à la mairie"
+      }
+    },
+    {
+      "file": "04-plans-place-de-l-independance.jpg",
+      "alt": {
+        "en": "Adama Bictogo presenting the plans for the Place de l'Indépendance to Tiakola",
+        "fr": "Adama Bictogo présente à Tiakola les plans de la Place de l'Indépendance"
+      }
+    },
+    {
+      "file": "05-meme-equipe.jpg",
+      "alt": {
+        "en": "Adama Bictogo, in the number 10 shirt, and Tiakola on the same team at the Espace Jesse Jackson",
+        "fr": "Adama Bictogo, maillot numéro 10, et Tiakola dans la même équipe à l'Espace Jesse Jackson"
+      }
+    },
+    {
+      "file": "06-accueil-mairie.jpg",
+      "alt": {
+        "en": "Tiakola smiling among the welcome party at the Mairie de Yopougon",
+        "fr": "Tiakola souriant au milieu de l'accueil à la Mairie de Yopougon"
+      }
+    },
+    {
+      "file": "07-delegation.jpg",
+      "alt": {
+        "en": "Adama Bictogo and Tiakola walking with the delegation in Yopougon",
+        "fr": "Adama Bictogo et Tiakola marchent avec la délégation dans Yopougon"
+      }
+    },
+    {
+      "file": "08-film-carton-final.jpg",
+      "alt": {
+        "en": "Title card of the film: Tiakola à Yop, 15.12.2026, with the AToure logo",
+        "fr": "Carton final du film : Tiakola à Yop, 15.12.2026, avec le logo AToure"
+      }
+    }
   ],
   "photo_credit": "to confirm"
 }

@@ -10,7 +10,8 @@ in this folder.
 | `case-study.md` | The page text, in English then French, ready to paste |
 | `data.json` | The same facts as structured data: the three stops, the media coverage and links, the film, the Instagram caption, and each image with its alt text in both languages |
 | `images/` | Eight web-sized images (2000 px on the long side, camera and location data removed) |
-| `video/tiakola-a-yop-16x9.mp4` | The film for the website: 16:9, 1920 x 1080, 59.5 seconds, about 34 MB. Use `images/08-film-carton-final.jpg` as its poster |
+| `video/tiakola-a-yop-16x9-max-hd.mp4` | The film for the website in max HD: 16:9, 1920 x 1080 (the footage's own resolution), 59.5 seconds, about 12 Mbps, about 90 MB. Use `images/08-film-carton-final.jpg` as its poster |
+| `video/tiakola-a-yop-16x9.mp4` | The same film, lighter (about 34 MB): loads faster on phones and slow connections |
 
 ## Images
 
@@ -36,7 +37,7 @@ The full-size photos are in the Google Drive folder for Tiakola à Yop, in
 - **Media links:** only the first link in `data.json` is confirmed as the
   Brut Afrique interview. Match the other five to their outlets.
 - **Photo credit:** add the photographer's name.
-- **The film:** the website version is in `video/`. Its opening plays as a
+- **The film:** the website version is in `video/`, in max HD and in a lighter copy. Its opening plays as a
   portrait panel that widens into the landscape footage, so nothing turns
   sideways on a computer. The Instagram version (about 120 MB) is not in this
   repository. Add the reel's Instagram link to `data.json` once it is posted.

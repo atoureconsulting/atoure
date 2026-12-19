@@ -177,13 +177,17 @@
     "instagram_url": "add once posted",
     "poster": "08-film-carton-final.jpg",
     "website_video": {
-      "file": "video/tiakola-a-yop-16x9.mp4",
-      "format": "16:9, 1920 x 1080, 59.5 seconds, H.264 and AAC, about 34 MB, ready to stream (fast start)",
+      "file": "video/tiakola-a-yop-16x9-max-hd.mp4",
+      "format": "16:9, 1920 x 1080 (full HD, the footage's own resolution), 59.5 seconds, H.264 at about 12 Mbps and AAC 320 kbps, about 90 MB, fast start",
       "description": {
         "en": "The same edit for a screen: the opening plays as a portrait panel in the middle of the frame, then widens into the landscape footage. Nothing turns sideways.",
         "fr": "Le même montage pour un écran : l'ouverture est un panneau vertical au centre de l'image, qui s'élargit vers les images en paysage. Rien ne tourne."
       },
-      "poster": "images/08-film-carton-final.jpg"
+      "poster": "images/08-film-carton-final.jpg",
+      "light_copy": {
+        "file": "video/tiakola-a-yop-16x9.mp4",
+        "format": "same film, about 4.5 Mbps, about 34 MB: loads faster on phones and slow connections"
+      }
     }
   },
   "instagram_caption": "Attiéké poisson ou bœuf bourguignon ? Tiakola a choisi son camp. 🇨🇮\n\nTiakola à Yop 2026.\n\nEn collaboration avec la Mairie de Yopougon @[mairie]\nAvec @[maire] et @[tiakola]\nConcept, stratégie, exécution : AToure Management & Consulting 🖤\n\n#TiakolaAYop #Yopougon #Abidjan",
